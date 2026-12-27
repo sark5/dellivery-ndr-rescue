@@ -1,0 +1,105 @@
+{
+  "ndr": {
+    "total": 2000,
+    "unique_awbs": 2000,
+    "unique_ndr_ids": 2000,
+    "reasons": {
+      "CUSTOMER_NOT_REACHABLE": 757,
+      "COD_NOT_READY": 245,
+      "CUSTOMER_REFUSED": 266,
+      "FUTURE_DELIVERY_REQUESTED": 270,
+      "ADDRESS_ISSUE": 462
+    },
+    "brands": {
+      "Wakefit": 198,
+      "Plum": 194,
+      "boAt": 201,
+      "Sugar Cosmetics": 200,
+      "Mamaearth": 164,
+      "Bewakoof": 196,
+      "Lenskart Lite": 201,
+      "Bombay Shaving Co": 215,
+      "Snitch": 199,
+      "The Souled Store": 232
+    },
+    "attempts": {
+      "2": 1015,
+      "1": 985
+    },
+    "preferred_languages": {
+      "unknown": 613,
+      "hi": 675,
+      "ta": 260,
+      "en": 452
+    },
+    "valid_pincodes": 2000,
+    "cod_amount": {
+      "minimum": 199,
+      "median": 899.0,
+      "maximum": 1649
+    }
+  },
+  "conversations": {
+    "total": 300,
+    "languages": {
+      "en": 94,
+      "hinglish": 88,
+      "hi": 69,
+      "ta": 49
+    },
+    "reasons": {
+      "ADDRESS_ISSUE": 70,
+      "CUSTOMER_NOT_REACHABLE": 101,
+      "CUSTOMER_REFUSED": 45,
+      "FUTURE_DELIVERY_REQUESTED": 47,
+      "COD_NOT_READY": 37
+    },
+    "outcomes": {
+      "address_update": 55,
+      "reattempt": 97,
+      "no_reply": 21,
+      "rto": 26,
+      "opt_out": 15,
+      "close_politely": 20,
+      "prepaid": 31,
+      "redirect": 18,
+      "no_promise": 17
+    },
+    "total_customer_turns": 499,
+    "empty_conversations": 21,
+    "median_turns": 2.0,
+    "mean_turns": 1.66,
+    "pincode_rejection_cases": 11,
+    "outcome_by_reason": {
+      "ADDRESS_ISSUE": {
+        "address_update": 55,
+        "opt_out": 6,
+        "no_reply": 9
+      },
+      "CUSTOMER_NOT_REACHABLE": {
+        "reattempt": 50,
+        "no_reply": 12,
+        "opt_out": 9,
+        "close_politely": 12,
+        "redirect": 18
+      },
+      "CUSTOMER_REFUSED": {
+        "rto": 26,
+        "no_promise": 11,
+        "close_politely": 8
+      },
+      "FUTURE_DELIVERY_REQUESTED": {
+        "reattempt": 47
+      },
+      "COD_NOT_READY": {
+        "prepaid": 31,
+        "no_promise": 6
+      }
+    },
+    "script_indicators": {
+      "latin": 332,
+      "hindi": 102,
+      "tamil": 77
+    }
+  }
+}

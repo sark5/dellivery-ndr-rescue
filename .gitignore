@@ -1,0 +1,13 @@
+
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+*.db
+.coverage
+htmlcov/
+.idea/
+.vscode/
+# Ignore all raw dataset files
+delivery-ndr-rescue/data/raw/*
